@@ -28,6 +28,8 @@ import BlogPage from './pages/BlogPage'
 
 import CommunityPage from './pages/CommunityPage'
 import TestimonialsPage from './pages/TestimonialsPage'
+import PrivacyPolicyPage from './pages/PrivacyPolicyPage'
+import TermsOfServicePage from './pages/TermsOfServicePage'
 
 const Home = () => (
   <>
@@ -57,6 +59,8 @@ function App() {
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/transparency" element={<TransparencyPage />} />
           <Route path="/blog" element={<BlogPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="/terms-of-service" element={<TermsOfServicePage />} />
         </Routes>
         <Footer />
       </main>

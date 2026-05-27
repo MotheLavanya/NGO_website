@@ -75,8 +75,8 @@ const Footer = () => {
         <div className="footer-bottom">
           <p>© 2024 HopeRise Foundation. {language === 'te' ? 'అన్ని హక్కులు మిగులు.' : 'All Rights Reserved.'}</p>
           <div className="bottom-links">
-            <a href="#">{language === 'te' ? 'గోప్యతా విధానం' : 'Privacy Policy'}</a>
-            <a href="#">{language === 'te' ? 'సేవా నిబంధనలు' : 'Terms of Service'}</a>
+            <Link to="/privacy-policy">{language === 'te' ? 'గోప్యతా విధానం' : 'Privacy Policy'}</Link>
+            <Link to="/terms-of-service">{language === 'te' ? 'సేవా నిబంధనలు' : 'Terms of Service'}</Link>
           </div>
           <button className="scroll-top-btn" onClick={handleScrollTop}>
             <ArrowUp size={20} />

@@ -21,7 +21,11 @@ const Navbar = () => {
     if (!document.getElementById('google-translate-script')) {
       window.googleTranslateElementInit = () => {
         new window.google.translate.TranslateElement(
-          { pageLanguage: 'en', autoDisplay: false },
+          { 
+            pageLanguage: 'en', 
+            includedLanguages: 'en,hi,te,ta,mr,bn,gu,kn,ml,pa,ur,or',
+            autoDisplay: false 
+          },
           'google_translate_element'
         );
       };
